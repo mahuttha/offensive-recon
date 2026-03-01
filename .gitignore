@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Scan output (never commit results)
+/tmp/
+*.output
+*.log
+
+# IDE
+.vscode/
+.idea/
